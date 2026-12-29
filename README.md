@@ -75,3 +75,7 @@ The sailing speed $v$ used to compute the travel times is 7 knots.
 | $c^H$ | Fixed operating cost per active trip | 300 | CNY/trip |
 | $c^T$ | Operating cost per unit of time | 200 | CNY/h |
 | $c^F$ | Fuel price | 6.96 | CNY/L |
+
+## Computational results
+
+Per-instance data and summaries for the computational experiments are available in the [Results directory](Results/README.md).

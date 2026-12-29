@@ -1,0 +1,193 @@
+Instance,Trip,Route
+5-compact_cluster-1,1,DEPOT -> R005+ -> R003+ -> R004- -> R002- -> R001+ -> DEPOT
+5-compact_cluster-2,1,DEPOT -> R005- -> R004+ -> R002- -> R001+ -> R003+ -> DEPOT
+5-compact_cluster-3,1,DEPOT -> R002- -> R001- -> R003- -> R005- -> R004+ -> DEPOT
+5-compact_cluster-4,1,DEPOT -> R002+ -> R003+ -> R001+ -> R005- -> R004- -> DEPOT
+5-compact_cluster-5,1,DEPOT -> R002- -> R001- -> R005- -> R003- -> R004- -> DEPOT
+5-corridor-1,1,DEPOT -> R003- -> R005- -> R002+ -> R004+ -> R001+ -> DEPOT
+5-corridor-2,1,DEPOT -> R004+ -> R005+ -> R002+ -> R001- -> R003+ -> DEPOT
+5-corridor-3,1,DEPOT -> R003+ -> R002- -> R001- -> R005+ -> R004+ -> DEPOT
+5-corridor-4,1,DEPOT -> R002+ -> R003- -> R001- -> R005+ -> R004- -> DEPOT
+5-corridor-5,1,DEPOT -> R003+ -> R001+ -> R005- -> R002+ -> R004- -> DEPOT
+5-dispersed-1,1,DEPOT -> R005+ -> R004+ -> R003+ -> R002- -> R001+ -> DEPOT
+5-dispersed-2,1,DEPOT -> R002+ -> R005- -> R004+ -> R001+ -> R003- -> DEPOT
+5-dispersed-3,1,DEPOT -> R005- -> R001- -> R003+ -> R002+ -> R004- -> DEPOT
+5-dispersed-4,1,DEPOT -> R003+ -> R002+ -> R001+ -> R004+ -> R005- -> DEPOT
+5-dispersed-5,1,DEPOT -> R005+ -> R001+ -> R003- -> R002+ -> R004- -> DEPOT
+10-compact_cluster-1,1,DEPOT -> R005+ -> R001- -> R002- -> R006+ -> R004+ -> R003+ -> DEPOT
+10-compact_cluster-1,2,DEPOT -> R008+ -> R007+ -> R010+ -> R009- -> DEPOT
+10-compact_cluster-2,1,DEPOT -> R006- -> R004- -> R010- -> R001- -> R008+ -> R009- -> DEPOT
+10-compact_cluster-2,2,DEPOT -> R007- -> R002+ -> R005- -> R003+ -> DEPOT
+10-compact_cluster-3,1,DEPOT -> R008- -> R001+ -> R010- -> R003- -> R002+ -> R006+ -> R004+ -> DEPOT
+10-compact_cluster-3,2,DEPOT -> R005- -> R007- -> R009+ -> DEPOT
+10-compact_cluster-4,1,DEPOT -> R010+ -> R007- -> R009+ -> R005- -> R002- -> R004- -> DEPOT
+10-compact_cluster-4,2,DEPOT -> R006+ -> R003+ -> R001- -> R008+ -> DEPOT
+10-compact_cluster-5,1,DEPOT -> R002- -> R006+ -> R008+ -> R010+ -> R009- -> R003+ -> R005+ -> DEPOT
+10-compact_cluster-5,2,DEPOT -> R004+ -> R007- -> R001+ -> DEPOT
+10-corridor-1,1,DEPOT -> R003- -> R005+ -> R001- -> R004+ -> R006+ -> R002- -> DEPOT
+10-corridor-1,2,DEPOT -> R007+ -> R008- -> R009+ -> R010+ -> DEPOT
+10-corridor-2,1,DEPOT -> R001- -> R010+ -> R008+ -> R006+ -> R004+ -> R009- -> DEPOT
+10-corridor-2,2,DEPOT -> R002+ -> R005- -> R007- -> R003+ -> DEPOT
+10-corridor-3,1,DEPOT -> R003- -> R001- -> R007+ -> R010- -> R008+ -> R006- -> R004+ -> DEPOT
+10-corridor-3,2,DEPOT -> R002- -> R005- -> R009+ -> DEPOT
+10-corridor-4,1,DEPOT -> R010+ -> R005+ -> R004- -> R009- -> R007- -> R002- -> DEPOT
+10-corridor-4,2,DEPOT -> R006+ -> R003- -> R001- -> R008+ -> DEPOT
+10-corridor-5,1,DEPOT -> R004+ -> R006+ -> R002- -> R010- -> R007+ -> R009- -> R003- -> DEPOT
+10-corridor-5,2,DEPOT -> R005- -> R008+ -> R001+ -> DEPOT
+10-dispersed-1,1,DEPOT -> R004+ -> R003+ -> R006+ -> R002- -> R001+ -> R005- -> DEPOT
+10-dispersed-1,2,DEPOT -> R008- -> R007+ -> R010+ -> R009- -> DEPOT
+10-dispersed-2,1,DEPOT -> R009- -> R008+ -> R010+ -> R006+ -> R004+ -> R001- -> DEPOT
+10-dispersed-2,2,DEPOT -> R002+ -> R007+ -> R005- -> R003- -> DEPOT
+10-dispersed-3,1,DEPOT -> R007- -> R003- -> R004+ -> R006- -> R002+ -> R010+ -> R001+ -> DEPOT
+10-dispersed-3,2,DEPOT -> R005+ -> R008- -> R009- -> DEPOT
+10-dispersed-4,1,DEPOT -> R007- -> R005+ -> R004- -> R009- -> R002- -> R010- -> DEPOT
+10-dispersed-4,2,DEPOT -> R003- -> R006- -> R001+ -> R008- -> DEPOT
+10-dispersed-5,1,DEPOT -> R008- -> R002+ -> R007- -> R003+ -> R009+ -> R006+ -> R005- -> DEPOT
+10-dispersed-5,2,DEPOT -> R010- -> R004- -> R001- -> DEPOT
+15-compact_cluster-1,1,DEPOT -> R005+ -> R007- -> R015- -> R010- -> R013+ -> R004+ -> DEPOT
+15-compact_cluster-1,2,DEPOT -> R003- -> R008+ -> R011- -> R002- -> R006+ -> R009- -> R012+ -> DEPOT
+15-compact_cluster-1,3,DEPOT -> R014+ -> R001+ -> DEPOT
+15-compact_cluster-2,1,DEPOT -> R014+ -> R011+ -> R013- -> R001- -> R008+ -> R009- -> DEPOT
+15-compact_cluster-2,2,DEPOT -> R007- -> R012- -> R006- -> R015- -> R003- -> R004- -> R010- -> R005+ -> DEPOT
+15-compact_cluster-2,3,DEPOT -> R002- -> DEPOT
+15-compact_cluster-3,1,DEPOT -> R004- -> R001+ -> R008- -> R011+ -> R009+ -> R012- -> DEPOT
+15-compact_cluster-3,2,DEPOT -> R014+ -> R010- -> R007- -> R006+ -> R005+ -> R015- -> DEPOT
+15-compact_cluster-3,3,DEPOT -> R013- -> R002+ -> R003- -> DEPOT
+15-compact_cluster-4,1,DEPOT -> R011+ -> R002+ -> R003+ -> R009- -> R015+ -> R013+ -> DEPOT
+15-compact_cluster-4,2,DEPOT -> R004+ -> R014+ -> R008- -> R012- -> R001- -> R007+ -> R010- -> DEPOT
+15-compact_cluster-4,3,DEPOT -> R006+ -> R005+ -> DEPOT
+15-compact_cluster-5,1,DEPOT -> R013+ -> R015+ -> R006- -> R009- -> R011+ -> R012- -> R014+ -> DEPOT
+15-compact_cluster-5,2,DEPOT -> R004+ -> R002+ -> R007- -> R001+ -> R008+ -> R010+ -> R003+ -> R005+ -> DEPOT
+15-corridor-1,1,DEPOT -> R007+ -> R005+ -> R010+ -> R011- -> R015+ -> R013+ -> DEPOT
+15-corridor-1,2,DEPOT -> R003- -> R008+ -> R002- -> R009+ -> R004+ -> R006+ -> R012+ -> DEPOT
+15-corridor-1,3,DEPOT -> R014+ -> R001+ -> DEPOT
+15-corridor-2,1,DEPOT -> R011+ -> R014+ -> R008- -> R013- -> R001+ -> R009- -> DEPOT
+15-corridor-2,2,DEPOT -> R012+ -> R007- -> R015- -> R006- -> R004- -> R010- -> R003- -> R005+ -> DEPOT
+15-corridor-2,3,DEPOT -> R002- -> DEPOT
+15-corridor-3,1,DEPOT -> R004- -> R001- -> R008- -> R012- -> R005+ -> R007- -> DEPOT
+15-corridor-3,2,DEPOT -> R006+ -> R010- -> R014+ -> R011+ -> R009+ -> R015- -> DEPOT
+15-corridor-3,3,DEPOT -> R013+ -> R002- -> R003+ -> DEPOT
+15-corridor-4,1,DEPOT -> R004+ -> R011+ -> R003+ -> R012+ -> R013+ -> R001- -> R008+ -> DEPOT
+15-corridor-4,2,DEPOT -> R009- -> R007- -> R014- -> R015+ -> R002+ -> R010- -> DEPOT
+15-corridor-4,3,DEPOT -> R006+ -> R005+ -> DEPOT
+15-corridor-5,1,DEPOT -> R006- -> R001+ -> R015- -> R009+ -> R013+ -> R002+ -> R014+ -> DEPOT
+15-corridor-5,2,DEPOT -> R004+ -> R003- -> R011- -> R008- -> R007- -> R012- -> R010- -> R005+ -> DEPOT
+15-dispersed-1,1,DEPOT -> R011- -> R010- -> R007- -> R015+ -> R013+ -> R005- -> DEPOT
+15-dispersed-1,2,DEPOT -> R003- -> R008- -> R002+ -> R006- -> R004- -> R009+ -> R012+ -> DEPOT
+15-dispersed-1,3,DEPOT -> R014- -> R001+ -> DEPOT
+15-dispersed-2,1,DEPOT -> R011- -> R014- -> R013- -> R008- -> R009- -> R001- -> DEPOT
+15-dispersed-2,2,DEPOT -> R007+ -> R015- -> R012- -> R005- -> R006- -> R010- -> R004+ -> R003- -> DEPOT
+15-dispersed-2,3,DEPOT -> R002- -> DEPOT
+15-dispersed-3,1,DEPOT -> R005- -> R004+ -> R011- -> R009- -> R012- -> DEPOT
+15-dispersed-3,2,DEPOT -> R007- -> R015+ -> R006- -> R014+ -> R008+ -> R010+ -> R001+ -> DEPOT
+15-dispersed-3,3,DEPOT -> R013+ -> R002- -> R003- -> DEPOT
+15-dispersed-4,1,DEPOT -> R011+ -> R007+ -> R012- -> R013+ -> R002- -> R010- -> DEPOT
+15-dispersed-4,2,DEPOT -> R004- -> R001+ -> R009- -> R014- -> R008- -> R015- -> R003+ -> DEPOT
+15-dispersed-4,3,DEPOT -> R006+ -> R005- -> DEPOT
+15-dispersed-5,1,DEPOT -> R015+ -> R006- -> R009- -> R003- -> R004- -> R012- -> R013- -> DEPOT
+15-dispersed-5,2,DEPOT -> R011+ -> R008- -> R002+ -> R007- -> R001- -> R010+ -> R014- -> R005- -> DEPOT
+20-compact_cluster-1,1,DEPOT -> R004- -> R010- -> R002- -> R001+ -> R009- -> R005- -> DEPOT
+20-compact_cluster-1,2,DEPOT -> R003- -> R012+ -> R017+ -> R014+ -> R011- -> R019+ -> R015+ -> DEPOT
+20-compact_cluster-1,3,DEPOT -> R020- -> R007- -> R006+ -> R013- -> R018+ -> R016+ -> R008- -> DEPOT
+20-compact_cluster-2,1,DEPOT -> R005+ -> R006+ -> R009+ -> R013- -> R016+ -> R020- -> R001- -> R014- -> DEPOT
+20-compact_cluster-2,2,DEPOT -> R008- -> R002- -> R004+ -> R011+ -> R012- -> R017+ -> R015+ -> DEPOT
+20-compact_cluster-2,3,DEPOT -> R010+ -> R018+ -> R007+ -> R003- -> R019- -> DEPOT
+20-compact_cluster-3,1,DEPOT -> R013- -> R002+ -> R016- -> R006- -> R009+ -> R012- -> DEPOT
+20-compact_cluster-3,2,DEPOT -> R020+ -> R001- -> R008+ -> R014+ -> R010- -> R005+ -> R015- -> DEPOT
+20-compact_cluster-3,3,DEPOT -> R004- -> R011+ -> R003- -> R017- -> R018- -> R007+ -> R019+ -> DEPOT
+20-compact_cluster-4,1,DEPOT -> R016+ -> R003- -> R012+ -> R001+ -> R020+ -> R010- -> R013+ -> DEPOT
+20-compact_cluster-4,2,DEPOT -> R019+ -> R008- -> R007+ -> R014+ -> R009- -> R006- -> R011- -> DEPOT
+20-compact_cluster-4,3,DEPOT -> R017+ -> R015- -> R002+ -> R018- -> R005+ -> R004- -> DEPOT
+20-compact_cluster-5,1,DEPOT -> R009+ -> R001- -> R014+ -> R015- -> R011+ -> R012+ -> DEPOT
+20-compact_cluster-5,2,DEPOT -> R013+ -> R018+ -> R006+ -> R010+ -> R020- -> R004- -> R002- -> DEPOT
+20-compact_cluster-5,3,DEPOT -> R008- -> R019- -> R003+ -> R017- -> R007+ -> R016- -> R005- -> DEPOT
+20-corridor-1,1,DEPOT -> R010- -> R001+ -> R005- -> R002+ -> R012+ -> R009- -> R003+ -> DEPOT
+20-corridor-1,2,DEPOT -> R019- -> R004+ -> R006+ -> R011+ -> R014- -> R017- -> DEPOT
+20-corridor-1,3,DEPOT -> R013- -> R007- -> R020- -> R015- -> R018+ -> R016- -> R008- -> DEPOT
+20-corridor-2,1,DEPOT -> R009+ -> R001- -> R010+ -> R011+ -> R006+ -> R015- -> DEPOT
+20-corridor-2,2,DEPOT -> R012- -> R018+ -> R014+ -> R013+ -> R020- -> R002- -> R004+ -> DEPOT
+20-corridor-2,3,DEPOT -> R008- -> R003+ -> R007- -> R016+ -> R019- -> R017- -> R005- -> DEPOT
+20-corridor-3,1,DEPOT -> R020+ -> R001- -> R014+ -> R006- -> R013+ -> R002- -> R016+ -> DEPOT
+20-corridor-3,2,DEPOT -> R008- -> R012- -> R010+ -> R005- -> R009+ -> R015- -> DEPOT
+20-corridor-3,3,DEPOT -> R004- -> R007+ -> R018- -> R011- -> R017+ -> R003+ -> R019+ -> DEPOT
+20-corridor-4,1,DEPOT -> R016+ -> R020+ -> R003- -> R001+ -> R013- -> R012- -> R010- -> DEPOT
+20-corridor-4,2,DEPOT -> R008- -> R011- -> R014+ -> R007+ -> R009+ -> R006+ -> R019- -> DEPOT
+20-corridor-4,3,DEPOT -> R002+ -> R017+ -> R015- -> R018+ -> R005+ -> R004- -> DEPOT
+20-corridor-5,1,DEPOT -> R004+ -> R015+ -> R002- -> R007- -> R019+ -> R009- -> R003- -> R018+ -> DEPOT
+20-corridor-5,2,DEPOT -> R014- -> R020+ -> R017+ -> R013- -> R011- -> R008- -> R016+ -> R005+ -> DEPOT
+20-corridor-5,3,DEPOT -> R001+ -> R006- -> R010+ -> R012+ -> DEPOT
+20-dispersed-1,1,DEPOT -> R010- -> R002- -> R001+ -> R004+ -> R019+ -> R003+ -> R012+ -> R005- -> DEPOT
+20-dispersed-1,2,DEPOT -> R011- -> R017- -> R014+ -> R006- -> R015- -> R009- -> DEPOT
+20-dispersed-1,3,DEPOT -> R020- -> R013- -> R007+ -> R008+ -> R016- -> R018- -> DEPOT
+20-dispersed-2,1,DEPOT -> R020+ -> R010+ -> R012- -> R015- -> R013- -> R005- -> R009+ -> DEPOT
+20-dispersed-2,2,DEPOT -> R011- -> R017- -> R014- -> R006+ -> R007- -> R003- -> R001- -> DEPOT
+20-dispersed-2,3,DEPOT -> R002+ -> R008+ -> R019- -> R004+ -> R018- -> R016- -> DEPOT
+20-dispersed-3,1,DEPOT -> R004+ -> R006- -> R002+ -> R013- -> R012- -> R016+ -> DEPOT
+20-dispersed-3,2,DEPOT -> R009+ -> R020+ -> R014+ -> R008+ -> R010+ -> R001+ -> R005+ -> DEPOT
+20-dispersed-3,3,DEPOT -> R018- -> R015+ -> R017- -> R011- -> R003- -> R007- -> R019+ -> DEPOT
+20-dispersed-4,1,DEPOT -> R020+ -> R019+ -> R001+ -> R013- -> R012+ -> R003+ -> R010- -> DEPOT
+20-dispersed-4,2,DEPOT -> R006- -> R014+ -> R009+ -> R016+ -> R008+ -> R015- -> R011- -> DEPOT
+20-dispersed-4,3,DEPOT -> R007+ -> R002+ -> R017- -> R018- -> R004- -> R005- -> DEPOT
+20-dispersed-5,1,DEPOT -> R001+ -> R014- -> R010- -> R015- -> R009+ -> DEPOT
+20-dispersed-5,2,DEPOT -> R012+ -> R020- -> R011- -> R013- -> R006+ -> R018+ -> R002- -> DEPOT
+20-dispersed-5,3,DEPOT -> R008- -> R003+ -> R019+ -> R007- -> R017- -> R016+ -> R004- -> R005- -> DEPOT
+25-compact_cluster-1,1,DEPOT -> R005- -> R014+ -> R010+ -> R020+ -> R021- -> DEPOT
+25-compact_cluster-1,2,DEPOT -> R024+ -> R008- -> R016+ -> R022+ -> R015+ -> R011- -> R003+ -> DEPOT
+25-compact_cluster-1,3,DEPOT -> R009- -> R017+ -> R018- -> R025- -> R023- -> R006- -> R007- -> DEPOT
+25-compact_cluster-1,4,DEPOT -> R002- -> R013+ -> R019+ -> R012+ -> R001- -> R004+ -> DEPOT
+25-compact_cluster-2,1,DEPOT -> R003- -> R011+ -> R007- -> R022- -> R020+ -> R017+ -> R008- -> DEPOT
+25-compact_cluster-2,2,DEPOT -> R012+ -> R015- -> R023- -> R010- -> R005+ -> R013- -> R021+ -> DEPOT
+25-compact_cluster-2,3,DEPOT -> R004- -> R001+ -> R009+ -> R006+ -> R016+ -> R018+ -> DEPOT
+25-compact_cluster-2,4,DEPOT -> R025- -> R024+ -> R014+ -> R002- -> R019+ -> DEPOT
+25-compact_cluster-3,1,DEPOT -> R007+ -> R015- -> R020+ -> R011+ -> R009- -> R014+ -> DEPOT
+25-compact_cluster-3,2,DEPOT -> R019- -> R003+ -> R018- -> R025+ -> R021+ -> R023- -> R016- -> DEPOT
+25-compact_cluster-3,3,DEPOT -> R024- -> R001+ -> R010+ -> R002- -> R008- -> R012+ -> DEPOT
+25-compact_cluster-3,4,DEPOT -> R022- -> R006+ -> R017- -> R005+ -> R004- -> R013+ -> DEPOT
+25-compact_cluster-4,1,DEPOT -> R014- -> R025+ -> R017- -> R018- -> R011- -> R010+ -> R023- -> DEPOT
+25-compact_cluster-4,2,DEPOT -> R006+ -> R021+ -> R005+ -> R001- -> R009+ -> R024+ -> R008- -> DEPOT
+25-compact_cluster-4,3,DEPOT -> R007- -> R012- -> R013- -> R002- -> R016+ -> R004- -> DEPOT
+25-compact_cluster-4,4,DEPOT -> R015- -> R003- -> R019+ -> R022+ -> R020+ -> DEPOT
+25-compact_cluster-5,1,DEPOT -> R007+ -> R020+ -> R002- -> R008+ -> R021- -> R010+ -> R001+ -> DEPOT
+25-compact_cluster-5,2,DEPOT -> R005+ -> R003+ -> R024+ -> R018- -> R023+ -> R004- -> R015+ -> DEPOT
+25-compact_cluster-5,3,DEPOT -> R014+ -> R025+ -> R011+ -> R017- -> R009- -> DEPOT
+25-compact_cluster-5,4,DEPOT -> R022+ -> R019- -> R013+ -> R016- -> R012+ -> R006+ -> DEPOT
+25-corridor-1,1,DEPOT -> R015- -> R010+ -> R003+ -> R014+ -> R016- -> R005- -> R021+ -> DEPOT
+25-corridor-1,2,DEPOT -> R017+ -> R023- -> R024- -> R022- -> R011+ -> R008+ -> R020- -> DEPOT
+25-corridor-1,3,DEPOT -> R018- -> R025- -> R007+ -> R009+ -> R006- -> R001- -> R012+ -> DEPOT
+25-corridor-1,4,DEPOT -> R013+ -> R019+ -> R002+ -> R004+ -> DEPOT
+25-corridor-2,1,DEPOT -> R017- -> R007+ -> R012+ -> R008+ -> R022- -> R011- -> R003- -> DEPOT
+25-corridor-2,2,DEPOT -> R023- -> R020- -> R010+ -> R001- -> R015- -> DEPOT
+25-corridor-2,3,DEPOT -> R013- -> R009- -> R021- -> R005+ -> R004+ -> R016+ -> R006+ -> DEPOT
+25-corridor-2,4,DEPOT -> R024+ -> R002+ -> R014+ -> R025+ -> R019- -> R018+ -> DEPOT
+25-corridor-3,1,DEPOT -> R019- -> R024+ -> R002- -> R009+ -> R014- -> R012- -> R017+ -> DEPOT
+25-corridor-3,2,DEPOT -> R021- -> R022+ -> R013+ -> R016- -> R003- -> R008+ -> DEPOT
+25-corridor-3,3,DEPOT -> R025+ -> R001- -> R010+ -> R023+ -> R005- -> R006- -> R007- -> DEPOT
+25-corridor-3,4,DEPOT -> R018+ -> R020+ -> R011+ -> R015+ -> R004+ -> DEPOT
+25-corridor-4,1,DEPOT -> R014+ -> R017- -> R010+ -> R025+ -> R023+ -> R006- -> R018- -> DEPOT
+25-corridor-4,2,DEPOT -> R001- -> R021+ -> R011+ -> R007+ -> R008- -> R012- -> R005+ -> DEPOT
+25-corridor-4,3,DEPOT -> R024- -> R022- -> R013- -> R016+ -> R009+ -> R004- -> DEPOT
+25-corridor-4,4,DEPOT -> R019- -> R015+ -> R002- -> R003- -> R020+ -> DEPOT
+25-corridor-5,1,DEPOT -> R024- -> R008+ -> R007+ -> R020- -> DEPOT
+25-corridor-5,2,DEPOT -> R021- -> R002- -> R023+ -> R010- -> R001+ -> R018- -> R005- -> DEPOT
+25-corridor-5,3,DEPOT -> R004+ -> R014+ -> R011- -> R003+ -> R025+ -> R015+ -> R019- -> R016+ -> DEPOT
+25-corridor-5,4,DEPOT -> R012- -> R009+ -> R017+ -> R013- -> R022- -> R006+ -> DEPOT
+25-dispersed-1,1,DEPOT -> R005+ -> R016- -> R010- -> R014- -> R008+ -> R003+ -> R023- -> R021+ -> DEPOT
+25-dispersed-1,2,DEPOT -> R022- -> R015+ -> R024+ -> R020+ -> R009- -> DEPOT
+25-dispersed-1,3,DEPOT -> R011- -> R018+ -> R025+ -> R017+ -> R007- -> R012+ -> DEPOT
+25-dispersed-1,4,DEPOT -> R013- -> R006+ -> R002- -> R019- -> R001+ -> R004- -> DEPOT
+25-dispersed-2,1,DEPOT -> R024+ -> R002+ -> R021+ -> R014- -> R019+ -> DEPOT
+25-dispersed-2,2,DEPOT -> R012+ -> R022+ -> R009+ -> R017+ -> R025+ -> R016- -> R013+ -> DEPOT
+25-dispersed-2,3,DEPOT -> R003+ -> R023- -> R007+ -> R006+ -> R008- -> R001+ -> R020- -> DEPOT
+25-dispersed-2,4,DEPOT -> R005- -> R010+ -> R018- -> R011+ -> R015- -> R004- -> DEPOT
+25-dispersed-3,1,DEPOT -> R010+ -> R012+ -> R019- -> R018- -> DEPOT
+25-dispersed-3,2,DEPOT -> R001- -> R011+ -> R017- -> R023- -> R007- -> R016+ -> R025- -> R002+ -> DEPOT
+25-dispersed-3,3,DEPOT -> R005+ -> R022+ -> R009+ -> R024+ -> R013- -> R020- -> R004- -> DEPOT
+25-dispersed-3,4,DEPOT -> R015- -> R006- -> R003- -> R014+ -> R021+ -> R008- -> DEPOT
+25-dispersed-4,1,DEPOT -> R025- -> R014+ -> R023+ -> R018- -> R017+ -> R011- -> R010+ -> DEPOT
+25-dispersed-4,2,DEPOT -> R006- -> R008- -> R009+ -> R001+ -> R024+ -> R004+ -> R007+ -> DEPOT
+25-dispersed-4,3,DEPOT -> R005+ -> R021- -> R012- -> R022+ -> R013- -> DEPOT
+25-dispersed-4,4,DEPOT -> R019+ -> R016+ -> R015- -> R002- -> R003- -> R020- -> DEPOT
+25-dispersed-5,1,DEPOT -> R008+ -> R024- -> R007+ -> R018- -> R002+ -> R010+ -> R020+ -> DEPOT
+25-dispersed-5,2,DEPOT -> R001+ -> R023- -> R004- -> R003+ -> R021+ -> R011- -> DEPOT
+25-dispersed-5,3,DEPOT -> R005+ -> R014- -> R025- -> R015+ -> R019- -> R016- -> DEPOT
+25-dispersed-5,4,DEPOT -> R013+ -> R012+ -> R022- -> R017+ -> R009+ -> R006+ -> DEPOT
