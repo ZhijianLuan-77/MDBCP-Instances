@@ -78,4 +78,13 @@ The sailing speed $v$ used to compute the travel times is 7 knots.
 
 ## Computational results
 
-Per-instance data and summaries for the computational experiments are available in the [Results directory](Results/README.md).
+The instance-level Excel workbooks are available in the [Results directory](Results/).
+
+- Section 5.2.1 · Algorithm performance. [TLBBD](Results/Results%20-%20TLBBD.xlsx), [GUROBI](Results/Results%20-%20GUROBI.xlsx), [ALNS](Results/Results%20-%20ALNS.xlsx), [Adapted Benders](Results/Results%20-%20Adapted%20Benders.xlsx).
+- Section 5.2.2 and Online Appendix N · Scheduling schemes. [EDF](Results/Results%20-%20EDF.xlsx), [NF](Results/Results%20-%20NF.xlsx), [TONN](Results/Results%20-%20TONN.xlsx).
+- Section 5.3 · Ablation studies. [BSP-MILP](Results/Results%20-%20BSP-MILP.xlsx), [No HH](Results/Results%20-%20No%20HH.xlsx), [Benders Cut Ablation](Results/Results%20-%20Benders%20Cut%20Ablation.xlsx), [BMP Enhancement Ablation](Results/Results%20-%20BMP%20Enhancement%20Ablation.xlsx).
+- Section 5.4 and Online Appendix O · Sensitivity analysis. [Vessel Payload Capacity](Results/Results%20-%20Vessel%20Payload%20Capacity.xlsx), [Collection Efficiency](Results/Results%20-%20Collection%20Efficiency.xlsx), [Unloading Time](Results/Results%20-%20Unloading%20Time.xlsx).
+
+OBJ, UB, and LB are in CNY. Gap is reported as $100(UB-LB)/UB$ when both bounds are available. The GUROBI workbook retains its estimated lower bounds. CPU is elapsed time in seconds, capped at 3,600 s per instance.
+
+For ALNS, the mean CPU includes the shared initialization in the equivalent elapsed time of each of the five runs. The Gap calculation uses the mean objective and the TLBBD reference value. The workbook also lists the best objective across the five runs.
