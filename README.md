@@ -1,4 +1,4 @@
-# Benchmark Instances for the Marine Debris Band Collection Problem
+# Marine Debris Band Collection Problem (MDBCP)
 
 This repository provides the benchmark instances and computational results for the marine debris band collection problem (MDBCP).
 
