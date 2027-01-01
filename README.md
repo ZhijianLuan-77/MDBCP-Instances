@@ -13,13 +13,13 @@ Each instance consists of two CSV files:
 
 ## External benchmark instances
 
-The [benchmark-instances](benchmark-instances/) directory documents the 34 external routing instances used to evaluate TLBBD. It provides case manifests, source links, and instructions for preparing the inputs.
+The [benchmark-instances](benchmark-instances/) directory contains the 34 external routing instances used to evaluate TLBBD.
 
-| Source | Instances |
+| Source | Instance files |
 | --- | ---: |
-| [Duan et al. (2021)](benchmark-instances/Duan-et-al-2021/instances.csv) | 3 |
-| [Duan and Zhang (2022)](benchmark-instances/Duan-and-Zhang-2022/instances.csv) | 8 |
-| [Ghiani et al. (2001)](benchmark-instances/Ghiani-et-al-2001/instances.csv) | 23 |
+| [Duan et al. (2021)](https://doi.org/10.1016/j.eswa.2021.115198) | [3](benchmark-instances/Duan-et-al-2021/) |
+| [Duan and Zhang (2022)](https://doi.org/10.1016/j.trc.2022.103649) | [8](benchmark-instances/Duan-and-Zhang-2022/) |
+| [Ghiani et al. (2001)](https://doi.org/10.1002/net.3) | [23](benchmark-instances/Ghiani-et-al-2001/) |
 
 ## Computational results
 
