@@ -1,0 +1,4 @@
+instance_id,filename,collection_sites,provenance,sha256
+Case 1,Case 1.csv,21,public_workbook,654bf36df610bd9d8a588a21688bd7eff7bd1d087042039a40b545743caa9346
+Case 2,Case 2.csv,31,public_workbook_with_supplemented_parameters,b0ded75d87261b443c8c9016bd0283d93acc0fe51db7204d6ca4baebb564add6
+Case 3,Case 3.csv,41,public_workbook_with_supplemented_parameters,791bc2202373f8f2e5d44c57a61cf7bf79fe86d8a60a99f5658fa8b3cd625cc2

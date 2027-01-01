@@ -11,6 +11,16 @@ Each instance consists of two CSV files:
 - `arc_*.csv`: debris-band coordinates, service lengths, weights, service times, and time windows.
 - `transfer_*.csv`: travel distances and times between directed service tasks and the depot.
 
+## External benchmark instances
+
+The [benchmark-instances](benchmark-instances/) directory documents the 34 external routing instances used to evaluate TLBBD. It provides case manifests, source links, and instructions for preparing the inputs.
+
+| Source | Instances |
+| --- | ---: |
+| [Duan et al. (2021)](benchmark-instances/Duan-et-al-2021/instances.csv) | 3 |
+| [Duan and Zhang (2022)](benchmark-instances/Duan-and-Zhang-2022/instances.csv) | 8 |
+| [Ghiani et al. (2001)](benchmark-instances/Ghiani-et-al-2001/instances.csv) | 23 |
+
 ## Computational results
 
 The [Results](Results/) directory contains instance-level results for algorithm comparisons, scheduling schemes, ablation studies, and sensitivity analyses.
